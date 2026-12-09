@@ -2,6 +2,72 @@
 
 > Every blog post on arkkahn.com, with summary, key points and full transcript. Author: Alex Kahn, AI transformation lead at Publicis Sapient.
 
+## Tasks are the atomic unit of AI transformation
+
+URL: https://arkkahn.com/blog/tasks-are-the-atomic-unit/  
+Published: 2026-12-08  
+Video: https://arkkahn.com/media/blog/tasks-are-the-atomic-unit.mp4 (154 seconds)
+
+### Summary
+
+Organizations are made of teams, teams of roles, roles of workflows, and workflows of tasks, so the outcome of any of them depends on its tasks being done well. In our experience in marketing, out-of-the-box AI is about 80% reliable on a given task, and closing the gap takes a human expert who finds and fixes its failures. Skip that step and you get agents you can’t diagnose and employees who don’t know what to do with them. Task-level AI fits into the work people already do, and it’s what redesigned work, with humans and agents collaborating, has to rest on.
+
+### Key points
+
+- Any construct in knowledge work, from a workflow to a whole organization, is built from tasks.
+- Even with the right context, out-of-the-box AI typically reaches about 80% reliability on a marketing task. A human expert gets it to 100%.
+- Task-level AI can be a Skill: a system prompt in plain English that experts can improve and you can move between platforms.
+- If an agent runs 70 tasks and the output is bad, you can’t tell which task went wrong.
+- A new agent gives people a new problem to solve. A task-level Skill fits into a slot they already have in their day.
+
+### Transcript
+
+#### Everything is built from tasks
+
+Using AI for tasks is only the first step in an AI transformation. But a mistake I see companies making is thinking they can skip straight to workflow agents and digital coworkers without first perfecting AI for individual tasks.
+
+Organizations are composed of teams. Teams are composed of roles. Roles are composed of workflows. Workflows are composed of tasks. Any construct in knowledge work is built from a series of tasks, and the successful completion of those tasks determines the successful outcome of that construct.
+
+[Image: Diagram: a stacked pyramid with Organization at the top, then Teams, Roles, Workflows and Tasks, each layer divided into narrower slices. One role is highlighted and connected by lines to three workflows, which connect to twelve tasks.]
+
+#### Getting from 80 to 100%
+
+In our experience in marketing, even with the right context, out-of-the-box AI typically gets us to about 80% reliability on a given task. Getting from 80 to 100% requires a human expert to use it, discover its failure modes, and systematically correct them.
+
+[Image: Grid of 100 dots labeled One marketing task, run 100 times, with the failed runs in orange. Beside it: Reliability 80%, and Human expert: Use it, Find failures.]
+
+#### A Skill in plain English
+
+This is simpler than it sounds. Task-level AI can just be a Skill in ChatGPT, Claude, or Copilot. It’s a system prompt written in plain English, so you can put it directly in the hands of the people qualified to make it better. And it’s copy-pastable, so you’re not tied to a particular platform when you eventually compose those capabilities into larger systems.
+
+[Image: A Skill card titled Campaign brief, with four instructions in plain English and a fifth, Never invent a statistic, highlighted as an expert edit.]
+
+#### Check for needles before building your haystack
+
+But imagine skipping that step and going straight to building an agent that, say, executes an entire marketing campaign. There might be 70 individual tasks involved. If you run it and find you don’t love the output, you have no idea if it’s because something went wrong at task 4 or task 43. How do you diagnose and fix that? Doesn’t it make more sense to check for needles before building your haystack?
+
+[Image: Diagram: a marketing campaign agent containing 70 numbered tasks, with a label reading Bad output below it and an orange ring around task 43.]
+
+#### The adoption problem
+
+And then there’s another problem with skipping straight to agents: adoption. When you give someone a powerful new AI agent, you’re also giving them a new problem to solve. What do I actually do with this thing? And when am I supposed to find the time to figure it out? You’re essentially asking every employee to design their own AI transformation.
+
+[Image: A Monday to Friday calendar with no free time, and an orange block reading Figure out the AI agent that has nowhere to go.]
+
+#### The slots are already there
+
+With task-level AI, you’ve answered those questions for them, because we all have natural slots to catch AI in our working day. Those slots are called tasks. The message is simply: keep doing your job as you do it today, except the next time you need to write a campaign brief, use this. And if you’ve involved them in building that tool, they already have a reason to trust it.
+
+[Image: Five everyday tasks, such as Write campaign brief, each connected to a matching task-level Skill.]
+
+#### Don’t skip the unglamorous work
+
+To be clear, the biggest gains from AI will come from redesigning work itself, with human and agent collaboration at the center.
+
+My point is, hold your horses. Accelerating individual tasks is unglamorous work. But if you skip it, the cool stuff won’t actually work the way it’s supposed to.
+
+[Image: Diagram: a three-layer pyramid with Redesigned work on top, Humans + agents in the middle and Tasks at the base. All three layers are hollow, because the Tasks layer was skipped.]
+
 ## Why “doing AI” makes your token costs explode
 
 URL: https://arkkahn.com/blog/ai-transformation/  

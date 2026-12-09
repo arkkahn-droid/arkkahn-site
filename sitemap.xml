@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://arkkahn.com/</loc></url>
-  <url><loc>https://arkkahn.com/blog/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://arkkahn.com/blog/</loc><lastmod>2026-12-08</lastmod></url>
+  <url>
+    <loc>https://arkkahn.com/blog/tasks-are-the-atomic-unit/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://arkkahn.com/media/blog/tasks-are-the-atomic-unit.jpg</video:thumbnail_loc>
+      <video:title>Tasks are the atomic unit of AI transformation</video:title>
+      <video:description>Companies want to skip straight to workflow agents and digital coworkers. But every workflow, role and team is built from tasks, so AI has to work reliably on individual tasks first.</video:description>
+      <video:content_loc>https://arkkahn.com/media/blog/tasks-are-the-atomic-unit.mp4</video:content_loc>
+      <video:duration>154</video:duration>
+      <video:publication_date>2026-12-08</video:publication_date>
+    </video:video>
+  </url>
   <url>
     <loc>https://arkkahn.com/blog/ai-transformation/</loc>
     <lastmod>2026-11-22</lastmod>

@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:00.050 --> 00:00:04.030
+Using AI for tasks is only the first step in an AI transformation.
+
+2
+00:00:04.610 --> 00:00:09.970
+But a mistake I see companies making is thinking they can skip straight to workflow agents and digital coworkers
+
+3
+00:00:10.300 --> 00:00:13.190
+without first perfecting AI for individual tasks.
+
+4
+00:00:13.740 --> 00:00:15.770
+Organizations are composed of teams.
+
+5
+00:00:16.220 --> 00:00:17.850
+Teams are composed of roles.
+
+6
+00:00:18.300 --> 00:00:20.150
+Roles are composed of workflows.
+
+7
+00:00:20.630 --> 00:00:22.510
+Workflows are composed of tasks.
+
+8
+00:00:23.170 --> 00:00:26.390
+Any construct in knowledge work is built from a series of tasks,
+
+9
+00:00:26.780 --> 00:00:28.710
+and the successful completion of those tasks
+
+10
+00:00:28.960 --> 00:00:31.470
+determines the successful outcome of that construct.
+
+11
+00:00:32.050 --> 00:00:33.370
+In our experience in marketing,
+
+12
+00:00:33.650 --> 00:00:35.020
+even with the right context,
+
+13
+00:00:35.260 --> 00:00:39.980
+out-of-the-box AI typically gets us to about 80% reliability on a given task.
+
+14
+00:00:40.650 --> 00:00:44.530
+Getting from 80 to 100% requires a human expert to use it,
+
+15
+00:00:44.880 --> 00:00:46.140
+discover its failure modes,
+
+16
+00:00:46.370 --> 00:00:47.810
+and systematically correct them.
+
+17
+00:00:48.440 --> 00:00:49.860
+This is simpler than it sounds.
+
+18
+00:00:50.320 --> 00:00:54.650
+Task-level AI can just be a Skill in ChatGPT, Claude, or Copilot.
+
+19
+00:00:55.320 --> 00:00:57.460
+It's a system prompt written in plain English,
+
+20
+00:00:57.750 --> 00:01:01.140
+so you can put it directly in the hands of the people qualified to make it better.
+
+21
+00:01:01.780 --> 00:01:03.040
+And it's copy-pastable,
+
+22
+00:01:03.410 --> 00:01:08.710
+so you're not tied to a particular platform when you eventually compose those capabilities into larger systems.
+
+23
+00:01:09.280 --> 00:01:13.300
+But imagine skipping that step and going straight to building an agent that, say,
+
+24
+00:01:13.400 --> 00:01:15.400
+executes an entire marketing campaign.
+
+25
+00:01:16.110 --> 00:01:18.470
+There might be 70 individual tasks involved.
+
+26
+00:01:19.100 --> 00:01:21.290
+If you run it and find you don't love the output,
+
+27
+00:01:21.700 --> 00:01:26.080
+you have no idea if it's because something went wrong at task 4 or task 43.
+
+28
+00:01:26.800 --> 00:01:28.160
+How do you diagnose and fix that?
+
+29
+00:01:28.840 --> 00:01:32.070
+Doesn't it make more sense to check for needles before building your haystack?
+
+30
+00:01:32.690 --> 00:01:35.290
+And then there's another problem with skipping straight to agents:
+
+31
+00:01:35.730 --> 00:01:36.320
+adoption.
+
+32
+00:01:36.970 --> 00:01:39.240
+When you give someone a powerful new AI agent,
+
+33
+00:01:39.570 --> 00:01:41.850
+you're also giving them a new problem to solve.
+
+34
+00:01:42.480 --> 00:01:44.000
+What do I actually do with this thing?
+
+35
+00:01:44.430 --> 00:01:46.510
+And when am I supposed to find the time to figure it out?
+
+36
+00:01:47.230 --> 00:01:51.320
+You're essentially asking every employee to design their own AI transformation.
+
+37
+00:01:52.000 --> 00:01:53.180
+With task-level AI,
+
+38
+00:01:53.390 --> 00:01:55.000
+you've answered those questions for them,
+
+39
+00:01:55.430 --> 00:01:58.600
+because we all have natural slots to catch AI in our working day.
+
+40
+00:01:59.170 --> 00:02:00.740
+Those slots are called tasks.
+
+41
+00:02:01.310 --> 00:02:02.180
+The message is simply:
+
+42
+00:02:02.630 --> 00:02:04.570
+keep doing your job as you do it today,
+
+43
+00:02:04.890 --> 00:02:07.130
+except the next time you need to write a campaign brief,
+
+44
+00:02:07.360 --> 00:02:08.010
+use this.
+
+45
+00:02:08.580 --> 00:02:10.390
+And if you've involved them in building that tool,
+
+46
+00:02:10.690 --> 00:02:12.330
+they already have a reason to trust it.
+
+47
+00:02:12.990 --> 00:02:13.600
+To be clear,
+
+48
+00:02:13.870 --> 00:02:17.340
+the biggest gains from AI will come from redesigning work itself,
+
+49
+00:02:17.640 --> 00:02:20.070
+with human and agent collaboration at the center.
+
+50
+00:02:20.600 --> 00:02:22.450
+My point is, hold your horses.
+
+51
+00:02:22.650 --> 00:02:26.070
+Accelerating individual tasks is unglamorous work.
+
+52
+00:02:26.470 --> 00:02:27.300
+But if you skip it,
+
+53
+00:02:27.580 --> 00:02:30.330
+the cool stuff won't actually work the way it's supposed to.

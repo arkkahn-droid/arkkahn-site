@@ -7,6 +7,14 @@
   <description>Short video explainers on AI transformation and natural language analytics.</description>
   <language>en</language>
   <item>
+    <title>Tasks are the atomic unit of AI transformation</title>
+    <link>https://arkkahn.com/blog/tasks-are-the-atomic-unit/</link>
+    <guid isPermaLink="true">https://arkkahn.com/blog/tasks-are-the-atomic-unit/</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Organizations are made of teams, teams of roles, roles of workflows, and workflows of tasks, so the outcome of any of them depends on its tasks being done well. In our experience in marketing, out-of-the-box AI is about 80% reliable on a given task, and closing the gap takes a human expert who finds and fixes its failures. Skip that step and you get agents you can’t diagnose and employees who don’t know what to do with them. Task-level AI fits into the work people already do, and it’s what redesigned work, with humans and agents collaborating, has to rest on.</description>
+    <enclosure url="https://arkkahn.com/media/blog/tasks-are-the-atomic-unit.mp4" type="video/mp4" length="8158165"/>
+  </item>
+  <item>
     <title>Why “doing AI” makes your token costs explode</title>
     <link>https://arkkahn.com/blog/ai-transformation/</link>
     <guid isPermaLink="true">https://arkkahn.com/blog/ai-transformation/</guid>

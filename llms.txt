@@ -6,6 +6,7 @@ This site has a short bio and a blog of video explainers. Each blog post is a pl
 
 ## Blog posts
 
+- [Tasks are the atomic unit of AI transformation](https://arkkahn.com/blog/tasks-are-the-atomic-unit/): Companies want to skip straight to workflow agents and digital coworkers. But every workflow, role and team is built from tasks, so AI has to work reliably on individual tasks first.
 - [Why “doing AI” makes your token costs explode](https://arkkahn.com/blog/ai-transformation/): Every task moves from open-ended exploration to a repeatable process. AI transformation means moving each task off frontier models once it crosses that threshold, so token cost per task falls over time instead of exploding.
 - [Talking to your data: why natural language analytics needs a semantic layer](https://arkkahn.com/blog/natural-language-analytics/): We built a tool that lets anyone on the team ask questions of company data in plain English. It only worked once we built a semantic layer that teaches the AI what our terms mean and how our datasets connect.
 
